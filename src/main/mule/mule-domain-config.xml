@@ -18,6 +18,9 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	<http:request-config name="HTTP_Process_API_request_configuration" doc:name="HTTP Request configuration" doc:id="b9bbc7c8-4355-4633-a8a9-d9a15c7df704" basePath="${http.process-api.basePath}" responseTimeout="${http.process-api.timeout}">
 		<http:request-connection host="${http.process-api.host}" port="${http.process-api.port}" />
 	</http:request-config>
+	<http:request-config name="HTTP_Mongo_DB_System_API_request_configuration" doc:name="HTTP Request configuration" doc:id="c3f7e52e-095b-471d-92f7-06cd42fd3632" basePath="${http.mongo-db-system-api.basePath}" responseTimeout="${http.mongo-db-system-api.timeout}">
+		<http:request-connection host="${http.mongo-db-system-api.host}" port="${http.mongo-db-system-api.port}" />
+	</http:request-config>
 
 
 </domain:mule-domain>
