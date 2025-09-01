@@ -15,6 +15,9 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	</http:listener-config>
 	<configuration-properties doc:name="Configuration properties" doc:id="acbe3777-7b10-465c-9dac-1541d61c3eb4" file="config/${env}-properties.yaml" />
 	<global-property doc:name="Global Property" doc:id="1132fdf3-8faf-466b-a425-097563db023d" name="env" value="local" />
+	<http:request-config name="HTTP_Process_API_request_configuration" doc:name="HTTP Request configuration" doc:id="b9bbc7c8-4355-4633-a8a9-d9a15c7df704" basePath="${http.process-api.basePath}" responseTimeout="${http.process-api.timeout}">
+		<http:request-connection host="${http.process-api.host}" port="${http.process-api.port}" />
+	</http:request-config>
 
 
 </domain:mule-domain>
