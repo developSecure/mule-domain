@@ -16,5 +16,16 @@ http:
     port: "8089"
     timeout: "120000" #2 min
     basePath: "mongodb-sa/api/${api.version}"
+  requester:
+    flights-process-api:
+      host: "localhost"
+      port: "8089"
+      basePath: "flights-process-pa/api/${api.version}"
+    flights-system-api:
+      host: "localhost"
+      port: "8089"
+      basePath: "american-flights-sa/api/${api.version}"
+  
+
     
     

@@ -21,6 +21,12 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	<http:request-config name="HTTP_Mongo_DB_System_API_request_configuration" doc:name="HTTP Request configuration" doc:id="c3f7e52e-095b-471d-92f7-06cd42fd3632" basePath="${http.mongo-db-system-api.basePath}" responseTimeout="${http.mongo-db-system-api.timeout}">
 		<http:request-connection host="${http.mongo-db-system-api.host}" port="${http.mongo-db-system-api.port}" />
 	</http:request-config>
+	<http:request-config name="HTTP_Flights_System_API_request_config" doc:name="HTTP Request configuration" doc:id="d897e513-40a4-4ef7-aaa8-f189e2ad6566" basePath="${http.requester.flights-system-api.basePath}">
+		<http:request-connection host="${http.requester.flights-system-api.host}" port="${http.requester.flights-system-api.port}" />
+	</http:request-config>
+	<http:request-config name="HTTP_Flights_Process_request_config" doc:name="HTTP Request configuration" doc:id="2d7846f8-cf7a-401d-8393-b3411867a6e2" basePath="${http.requester.flights-process-api.basePath}">
+		<http:request-connection host="${http.requester.flights-process-api.host}" port="${http.requester.flights-process-api.port}" />
+	</http:request-config>
 
 
 </domain:mule-domain>
