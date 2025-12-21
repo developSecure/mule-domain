@@ -20,11 +20,11 @@ http:
     flights-process-api:
       host: "localhost"
       port: "8089"
-      basePath: "flights-process-pa/api/${api.version}"
+      basePath: "flights-pa/api/v1"
     flights-system-api:
       host: "localhost"
       port: "8089"
-      basePath: "american-flights-sa/api/${api.version}"
+      basePath: "american-flights-sa/api/v1"
   
 
     
